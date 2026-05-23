@@ -297,6 +297,105 @@ h1.paper-article-title em { font-style: italic; }
 }
 
 /* ─────────────────────────────────────────────
+   VOICES — pull-quote section
+   ─────────────────────────────────────────────*/
+
+#voices {
+  margin-bottom: var(--s-8);
+}
+
+#voices > h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.85rem, 4vw, 2.4rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+  margin: 0 0 var(--s-2);
+}
+
+#voices > .voices-intro {
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--fg-60);
+  margin-bottom: var(--s-5);
+  max-width: var(--max-w-article);
+}
+
+.voices-subhead {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--fg-50);
+  margin: var(--s-5) 0 var(--s-3);
+}
+
+.quotes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 10px;
+}
+
+.pull-quote {
+  position: relative;
+  padding: var(--s-5);
+  background: rgba(178,75,243,0.03);
+  border: 1px solid rgba(178,75,243,0.15);
+  border-left: 2px solid var(--debate-accent);
+  border-radius: var(--r-card-sm);
+}
+
+.pull-quote-text {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 17px;
+  line-height: 1.4;
+  color: var(--fg);
+  letter-spacing: -0.005em;
+  margin-bottom: var(--s-3);
+}
+.pull-quote-text::before {
+  content: '“';
+  font-family: var(--font-display);
+  font-size: 32px;
+  line-height: 0;
+  color: var(--debate-accent);
+  margin-right: 4px;
+  opacity: 0.7;
+  vertical-align: -10px;
+}
+.pull-quote-text::after {
+  content: '”';
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 0;
+  color: var(--debate-accent);
+  margin-left: 2px;
+  opacity: 0.7;
+  vertical-align: -8px;
+}
+
+.pull-quote-attrib {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--debate-accent);
+  margin-bottom: 4px;
+}
+
+.pull-quote-source {
+  font-family: var(--font-body);
+  font-size: 12px;
+  color: var(--fg-50);
+  line-height: 1.5;
+}
+.pull-quote-source a { font-size: 12px; }
+
+/* ─────────────────────────────────────────────
    CLUSTERS
    ─────────────────────────────────────────────*/
 
@@ -728,6 +827,57 @@ footer p strong { color: var(--fg); font-weight: 500; }
 <a href="#entry-4.1">4.1 hooks-as-environment</a> · <a href="#entry-5.1">5.1 autoresearch protocol</a> · <a href="#entry-5.2">5.2 EVALS discipline</a> · <a href="#entry-5.4">5.4 compounding ratio</a> ·
 <a href="#entry-6.5">6.5 auto-mode tradeoff</a> · <a href="#debate-D1">D1 long-context vs files</a></p>
 <p><strong>30-minute path</strong>: read in cluster order, top to bottom (~36 entries + 6 debates).</p>
+</section>
+
+<section id="voices">
+<h2>Voices · 声音</h2>
+<p class="voices-intro">Pull-quotes that anchor the field. Top row: the frontier — what grapeot's <a href="https://grapeot.github.io/ai-self-evolution-landscape/">AI 自进化 · 领域直觉地图</a> records about recursive self-improvement. Bottom row: the working set — what this landscape says about daily-use practice. Two landscapes; one operating system.</p>
+
+<span class="voices-subhead">From the frontier — grapeot's AI self-evolution landscape</span>
+<div class="quotes-grid">
+
+<div class="pull-quote">
+<p class="pull-quote-text">The first ultraintelligent machine is the last invention that man need ever make.</p>
+<p class="pull-quote-attrib">I.J. Good · 1965</p>
+<p class="pull-quote-source">Cited in <a href="https://grapeot.github.io/ai-self-evolution-landscape/">grapeot's frontier landscape</a> — the historical anchor of the recursive-improvement thesis.</p>
+</div>
+
+<div class="pull-quote">
+<p class="pull-quote-text">每个 sigmoid 底部像指数。</p>
+<p class="pull-quote-attrib">Nathan Lambert · "Lossy Self-Improvement"</p>
+<p class="pull-quote-source">Cited in grapeot's frontier landscape. Translation: <em>"Every S-curve's bottom looks like exponential."</em> The skeptic's frame against runaway compounding.</p>
+</div>
+
+<div class="pull-quote">
+<p class="pull-quote-text">AI 已经在真实生产环境中优化自己——但离"自主决定优化什么"还有本质距离。</p>
+<p class="pull-quote-attrib">grapeot · frontier landscape, 2026-05</p>
+<p class="pull-quote-source">The synthesis sentence of the frontier landscape. Translation: <em>"AI now optimizes itself in production — but is still far from autonomously deciding what to optimize."</em></p>
+</div>
+
+</div>
+
+<span class="voices-subhead">From the working set — this landscape</span>
+<div class="quotes-grid">
+
+<div class="pull-quote">
+<p class="pull-quote-text">One resets each time, the other compounds continuously.</p>
+<p class="pull-quote-attrib">grapeot · context infrastructure thesis</p>
+<p class="pull-quote-source">The line that names the difference between chat-with-AI and file-based context. See <a href="#entry-1.5">entry 1.5</a> and axiom 008 (Compound, Don't Reset).</p>
+</div>
+
+<div class="pull-quote">
+<p class="pull-quote-text">Anything you find yourself reminding the AI of across multiple sessions belongs in the environment, not the prompt.</p>
+<p class="pull-quote-attrib">Vince Mask · X, 2026-05-22</p>
+<p class="pull-quote-source">The cleanest articulation of the hooks-vs-CLAUDE.md split. See <a href="#entry-1.6">entry 1.6</a> and <a href="#entry-4.1">entry 4.1</a>.</p>
+</div>
+
+<div class="pull-quote">
+<p class="pull-quote-text">If you cannot answer "what did this session leave behind?" five minutes after closing the window, the workflow is broken — fix the environment, not the model.</p>
+<p class="pull-quote-attrib">This landscape · entry 1.5</p>
+<p class="pull-quote-source">The compounding test as a single-question diagnostic. The mechanical version is now a Stop hook (2026-05-23) writing one row per session.</p>
+</div>
+
+</div>
 </section>
 
 <section class="cluster" id="cluster-1">
